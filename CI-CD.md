@@ -5,7 +5,6 @@
 ## CD: Continuous Delivery&Deployment
 - 지속적인 서비스 제공 및 지속적 베포(베포 자동화)
 
-***
 # CI/CD solutions
 - AWS CodeCommit
 - Jenkins
