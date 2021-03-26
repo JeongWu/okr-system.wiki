@@ -1,0 +1,5 @@
+- Pull
+  - 다른 branch pull: fetch+merge
+- Merge
+  - local과 merge: 수작업
+  - origin과 merge: commit된거 자동으로 update 
